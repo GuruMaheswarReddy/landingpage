@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { cn } from "@/lib/utils";
@@ -14,7 +13,7 @@ export function Hero() {
       aria-labelledby="hero-heading"
       className="relative h-[100vh] min-h-[680px] overflow-hidden bg-[#060c14]"
     >
-      {/* Background Image & Split Overlay Layer */}
+      {/* Background Video */}
       <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
         <motion.div
           className="absolute inset-0"
@@ -22,27 +21,19 @@ export function Hero() {
           animate={{ scale: 1 }}
           transition={{ duration: 1.2, ease: EASE }}
         >
-          <Image
-            src="/services/webbbbbb.png"
-            alt="Web and mobile app development"
-            fill
-            priority
-            sizes="100vw"
+          <video
+            autoPlay
+            loop
+            muted
+            playsInline
             className="h-full w-full object-cover object-center"
-          />
+          >
+            <source
+              src="/videos/0_Visualization_Flowing_3840x2160.mp4"
+              type="video/mp4"
+            />
+          </video>
         </motion.div>
-
-        {/* 1ST HALF: Dark/Cool Directional Gradient (Shades the left side like Image 1) */}
-        <div
-          aria-hidden
-          className="absolute inset-0 bg-gradient-to-r from-[#060c14]/85 via-[#060c14]/45 to-[#060c14]/20"
-        />
-
-        {/* 2ND HALF: Dual Radial Glow (Warm Orange top-right glow like Image 2 + Cyan bottom-left tone) */}
-        <div
-          aria-hidden
-          className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,90,0,0.28),transparent_48%),radial-gradient(circle_at_bottom_left,rgba(167,226,228,0.18),transparent_40%)]"
-        />
       </div>
 
       {/* Floating Navbar */}
@@ -68,19 +59,24 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: EASE }}
           className={cn(
-            /* TRANSPARENT GLASS CARD STYLING */
-            "relative mx-auto w-full max-w-[1140px]",
-            "rounded-[28px] sm:rounded-[36px] overflow-hidden",
-            "border border-white/10", 
-            "bg-[#0d1526]/45",        
-            "backdrop-blur-2xl",      
+            /* Glass Card Container */
+            "relative mx-auto w-full max-w-[920px]",
+            "rounded-[24px] sm:rounded-[32px] overflow-hidden",
+
+            /* Light glass border & styling */
+            "border border-white/10",
+            "bg-[#0d1526]/20",
+            "backdrop-blur-2xl",
             "shadow-[0_30px_90px_rgba(0,0,0,0.5)]",
-            "p-8 sm:p-12 lg:p-16 flex flex-col items-start text-left"
+
+            /* Balanced Padding */
+            "p-8 sm:p-12 lg:p-14",
+            "flex flex-col items-start text-left"
           )}
         >
-          {/* Eyebrow */}
-          <span className="mb-5 text-[11px] font-bold tracking-[0.25em] text-[#ff5a00] uppercase sm:mb-7 sm:text-xs">
-            DIGITAL PLATFORMS
+          {/* Eyebrow / Services Tag */}
+          <span className="mb-4 text-[11px] font-bold tracking-[0.25em] text-[#ff5a00] uppercase sm:mb-5 sm:text-xs">
+            WEBSITE • MARKETING • SEO
           </span>
 
           {/* Main Headline */}
@@ -93,18 +89,14 @@ export function Hero() {
               ease: EASE,
               delay: 0.1,
             }}
-            className="mb-6 max-w-[860px] text-[42px] leading-[1.08] font-bold tracking-tight text-white sm:mb-8 sm:text-[62px] lg:text-[76px]"
+            className="mb-5 max-w-[780px] text-[36px] leading-[1.12] font-bold tracking-tight text-white sm:text-[52px] lg:text-[62px]"
             style={{
               fontFamily:
                 "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
             }}
           >
-            Web and mobile apps{" "}
-            <br className="hidden sm:block" />
-            built for{" "}
-            <span className="text-[#ff5a00]">
-              launch and scale
-            </span>
+            Building digital experiences that drive{" "}
+            <span className="text-[#ff5a00]">real growth.</span>
           </motion.h1>
 
           {/* Description */}
@@ -116,11 +108,9 @@ export function Hero() {
               ease: EASE,
               delay: 0.2,
             }}
-            className="mb-8 max-w-2xl text-base leading-relaxed font-normal text-slate-200/90 sm:mb-10 sm:text-lg lg:text-xl"
+            className="mb-8 max-w-[640px] text-base leading-relaxed font-normal text-slate-200/90 sm:text-lg"
           >
-            From customer-facing products to internal business tools, we
-            design and build applications that are fast, reliable, and ready
-            for serious growth.
+            The Website Makers builds high-performing websites and result-driven digital strategies designed to grow your brand, increase visibility, and generate leads.
           </motion.p>
 
           {/* CTA */}

@@ -10,7 +10,7 @@ import Link from "next/link";
 const services = [
   {
     label: "Website Development",
-    href: "/website-development/",
+    href: "https://thewebsitemakers.in/website-development",
   },
   {
     label: "App Development",
@@ -18,19 +18,19 @@ const services = [
   },
   {
     label: "Software Development",
-    href: "/software-development/",
+    href: "https://thewebsitemakers.in/custom-software-development/",
   },
   {
     label: "Digital Marketing",
-    href: "/digital-marketing/",
+    href: "https://thewebsitemakers.in/digital-marketing",
   },
   {
     label: "Meta Ads",
-    href: "/meta-ads/",
+    href: "https://thewebsitemakers.in/meta-ads/",
   },
   {
     label: "SEO Services",
-    href: "/seo/",
+    href: "https://thewebsitemakers.in/seo",
   },
 ];
 
@@ -197,10 +197,10 @@ function LinkedinIcon() {
 }
 
 /* =========================================================
-   X ICON
+   X / INSTAGRAM (Updated from X to IG as per instructions)
 ========================================================= */
 
-function XIcon() {
+function InstagramIcon() {
   return (
     <svg
       width="21"
@@ -208,11 +208,13 @@ function XIcon() {
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"
-      strokeWidth="1.7"
+      strokeWidth="2"
       strokeLinecap="round"
+      strokeLinejoin="round"
     >
-      <path d="M5 4l14 16" />
-      <path d="M19 4 5 20" />
+      <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
     </svg>
   );
 }
@@ -366,7 +368,7 @@ function FooterLink({
     hover:text-[#273C70]
   `;
 
-  if (external) {
+  if (external || href.startsWith('http')) {
     return (
       <a
         href={href}
@@ -412,10 +414,6 @@ export function Footer() {
     locations[0]
   );
 
-  /* =======================================================
-     BACK TO TOP
-  ======================================================== */
-
   const scrollToTop = () => {
     window.scrollTo({
       top: 0,
@@ -425,10 +423,6 @@ export function Footer() {
 
   return (
     <footer className="w-full bg-white font-sans text-[#465481]">
-      {/* =====================================================
-          TOP FOOTER
-      ====================================================== */}
-
       <div className="border-t border-[#D3DCEB]">
         <div
           className="
@@ -455,10 +449,6 @@ export function Footer() {
               xl:gap-24
             "
           >
-            {/* =================================================
-                SERVICES
-            ================================================== */}
-
             <FooterColumn title="Services">
               {services.map((item) => (
                 <li key={item.href}>
@@ -469,10 +459,6 @@ export function Footer() {
               ))}
             </FooterColumn>
 
-            {/* =================================================
-                COMPANY
-            ================================================== */}
-
             <FooterColumn title="Company">
               {companyLinks.map((item) => (
                 <li key={item.href}>
@@ -482,10 +468,6 @@ export function Footer() {
                 </li>
               ))}
             </FooterColumn>
-
-            {/* =================================================
-                MORE FROM US
-            ================================================== */}
 
             <FooterColumn title="More From Us">
               {verticalLinks.map((item) => (
@@ -500,10 +482,6 @@ export function Footer() {
               ))}
             </FooterColumn>
 
-            {/* =================================================
-                SUPPORT
-            ================================================== */}
-
             <FooterColumn title="Support">
               {supportLinks.map((item) => (
                 <li key={item.href}>
@@ -516,10 +494,6 @@ export function Footer() {
           </div>
         </div>
       </div>
-
-      {/* =====================================================
-          BOTTOM BAR
-      ====================================================== */}
 
       <div className="border-t border-[#D3DCEB]">
         <div
@@ -541,10 +515,6 @@ export function Footer() {
             xl:px-20
           "
         >
-          {/* =================================================
-              LOCATION SELECTOR
-          ================================================== */}
-
           <div className="relative">
             <button
               type="button"
@@ -572,16 +542,10 @@ export function Footer() {
             >
               <span className="flex items-center gap-3">
                 <GlobeIcon />
-
                 <span>{selectedLocation.name}</span>
               </span>
-
               <ChevronDown />
             </button>
-
-            {/* =================================================
-                LOCATION DROPDOWN
-            ================================================== */}
 
             {locationOpen && (
               <div
@@ -618,26 +582,10 @@ export function Footer() {
                       hover:bg-[#F1F5FC]
                     "
                   >
-                    <span
-                      className="
-                        block
-                        text-[14px]
-                        font-medium
-                        text-[#344A7C]
-                      "
-                    >
+                    <span className="block text-[14px] font-medium text-[#344A7C]">
                       {location.name}
                     </span>
-
-                    <span
-                      className="
-                        mt-1
-                        block
-                        text-[12px]
-                        leading-relaxed
-                        text-slate-400
-                      "
-                    >
+                    <span className="mt-1 block text-[12px] leading-relaxed text-slate-400">
                       {location.phone}
                     </span>
                   </button>
@@ -645,10 +593,6 @@ export function Footer() {
               </div>
             )}
           </div>
-
-          {/* =================================================
-              SOCIAL ICONS
-          ================================================== */}
 
           <div
             className="
@@ -659,90 +603,23 @@ export function Footer() {
               lg:mr-auto
             "
           >
-            {/* Facebook */}
-
-            <a
-              href="#"
-              aria-label="Facebook"
-              className="
-                text-[#465481]
-                transition-all
-                duration-200
-                hover:-translate-y-0.5
-                hover:text-[#0038A8]
-              "
-            >
+            <a href="https://www.facebook.com/people/Thewebsitemakers/100086429208841/" target="_blank" aria-label="Facebook" className="text-[#465481] transition-all duration-200 hover:-translate-y-0.5 hover:text-[#0038A8]">
               <FacebookIcon />
             </a>
-
-            {/* LinkedIn */}
-
-            <a
-              href="#"
-              aria-label="LinkedIn"
-              className="
-                text-[#465481]
-                transition-all
-                duration-200
-                hover:-translate-y-0.5
-                hover:text-[#0038A8]
-              "
-            >
+            <a href="https://www.linkedin.com/company/thewebsitemakers/" target="_blank" aria-label="LinkedIn" className="text-[#465481] transition-all duration-200 hover:-translate-y-0.5 hover:text-[#0038A8]">
               <LinkedinIcon />
             </a>
-
-            {/* X */}
-
-            <a
-              href="#"
-              aria-label="X"
-              className="
-                text-[#465481]
-                transition-all
-                duration-200
-                hover:-translate-y-0.5
-                hover:text-[#0038A8]
-              "
-            >
-              <XIcon />
+            <a href="https://www.instagram.com/thewebsitemakers/" target="_blank" aria-label="Instagram" className="text-[#465481] transition-all duration-200 hover:-translate-y-0.5 hover:text-[#0038A8]">
+              <InstagramIcon />
             </a>
-
-            {/* YouTube */}
-
-            <a
-              href="#"
-              aria-label="YouTube"
-              className="
-                text-[#465481]
-                transition-all
-                duration-200
-                hover:-translate-y-0.5
-                hover:text-[#0038A8]
-              "
-            >
+            <a href="https://www.youtube.com/@thewebsitemakers" target="_blank" aria-label="YouTube" className="text-[#465481] transition-all duration-200 hover:-translate-y-0.5 hover:text-[#0038A8]">
               <YoutubeIcon />
             </a>
           </div>
 
-          {/* =================================================
-              COPYRIGHT
-          ================================================== */}
-
-          <p
-            className="
-              text-[14px]
-              md:text-[15px]
-              tracking-[-0.01em]
-              text-[#465481]
-              lg:whitespace-nowrap
-            "
-          >
+          <p className="text-[14px] md:text-[15px] tracking-[-0.01em] text-[#465481] lg:whitespace-nowrap">
             Copyright © {year} The Website Makers
           </p>
-
-          {/* =================================================
-              BACK TO TOP
-          ================================================== */}
 
           <button
             type="button"
@@ -769,13 +646,7 @@ export function Footer() {
               active:scale-95
             "
           >
-            <span
-              className="
-                transition-transform
-                duration-300
-                group-hover:-translate-y-1
-              "
-            >
+            <span className="transition-transform duration-300 group-hover:-translate-y-1">
               <ArrowUpIcon />
             </span>
           </button>

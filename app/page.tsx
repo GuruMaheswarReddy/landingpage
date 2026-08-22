@@ -1,61 +1,73 @@
-// app/page.tsx
+import { WhatsAppButton } from "@/components/ui/whatsapp-button";
 import { Footer } from "@/components/layout";
 
 import {
   Hero,
   WhatWeDo,
-  ServicesShowcase,
   Products,
-  CaseStudies,
-  DigitalMarketingCourses,
-  AlumniAchievements,
   VideoShowcase,
-  Comparison,
   Contact,
+  ClientLogos,
+  WebsiteShowcase,
+  DMPortfolio,
+  ProjectCTA,
 } from "@/components/sections";
 
 export default function Home() {
   return (
     <>
-      <main id="main-content" className="flex-1 scroll-smooth">
+      <main
+        id="main-content"
+        className="flex-1 scroll-smooth"
+      >
+        {/* 1. Hero */}
         <section id="hero">
           <Hero />
         </section>
 
+        {/* 2. What We Do */}
         <section id="services">
           <WhatWeDo />
-          <ServicesShowcase />
         </section>
 
-        <section id="courses">
-          <DigitalMarketingCourses />
+        {/* 3. Client Logos */}
+        <section id="clients">
+          <ClientLogos />
         </section>
 
+        {/* 4. Website Showcase */}
+        <section id="website-showcase">
+          <WebsiteShowcase />
+        </section>
+
+        {/* 5. Products */}
         <section id="products">
           <Products />
         </section>
 
+        {/* 6. Digital Marketing Portfolio */}
+        <section id="dm-portfolio">
+          <DMPortfolio />
+        </section>
+
+        {/* 7. Videos */}
         <section id="videos">
           <VideoShowcase />
         </section>
 
-        <section id="alumni">
-          <AlumniAchievements />
-        </section>
-
-        <section id="comparison">
-          <Comparison />
-        </section>
-
+        {/* 8. Contact */}
         <section id="contact">
           <Contact />
         </section>
 
-        <section id="case-studies">
-          <CaseStudies />
-        </section>
+        {/* 10. Project CTA */}
+        <ProjectCTA />
       </main>
 
+      {/* WhatsApp Button */}
+      <WhatsAppButton />
+
+      {/* Footer */}
       <Footer />
     </>
   );
