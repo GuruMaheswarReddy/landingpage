@@ -41,7 +41,7 @@ export function Hero() {
 
       {/* Fixed Vertical "Start a project" CTA Tab */}
       <Link
-        href="/contact"
+        href="/#contact"
         className="fixed top-1/2 right-0 z-40 hidden -translate-y-1/2 items-center justify-center bg-[#ff5a00] px-3 py-6 text-[11px] font-bold tracking-[0.2em] text-white uppercase transition-opacity hover:opacity-90 lg:flex"
         style={{
           writingMode: "vertical-rl",
@@ -59,19 +59,17 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: EASE }}
           className={cn(
-            /* Glass Card Container */
             "relative mx-auto w-full max-w-[920px]",
-            "rounded-[24px] sm:rounded-[32px] overflow-hidden",
+            "overflow-hidden rounded-[24px] sm:rounded-[32px]",
 
-            /* Light glass border & styling */
+            /* Glass Card */
             "border border-white/10",
             "bg-[#0d1526]/20",
             "backdrop-blur-2xl",
             "shadow-[0_30px_90px_rgba(0,0,0,0.5)]",
 
-            /* Balanced Padding */
-            "p-8 sm:p-12 lg:p-14",
-            "flex flex-col items-start text-left"
+            /* Padding */
+            "flex flex-col items-start p-8 text-left sm:p-12 lg:p-14"
           )}
         >
           {/* Eyebrow / Services Tag */}
@@ -110,7 +108,9 @@ export function Hero() {
             }}
             className="mb-8 max-w-[640px] text-base leading-relaxed font-normal text-slate-200/90 sm:text-lg"
           >
-            The Website Makers builds high-performing websites and result-driven digital strategies designed to grow your brand, increase visibility, and generate leads.
+            The Website Makers builds high-performing websites and
+            result-driven digital strategies designed to grow your brand,
+            increase visibility, and generate leads.
           </motion.p>
 
           {/* CTA */}
@@ -124,7 +124,7 @@ export function Hero() {
             }}
           >
             <Link
-              href="/contact"
+              href="/#contact"
               className="inline-flex items-center justify-center rounded-[4px] bg-[#ff5a00] px-7 py-4 text-[11px] font-bold tracking-[0.15em] text-white uppercase transition-colors duration-200 hover:bg-[#e04e00]"
             >
               START A PROJECT
