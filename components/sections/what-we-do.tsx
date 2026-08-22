@@ -1,7 +1,11 @@
 "use client";
 
 import React, { useState, useRef, useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import {
+  motion,
+  AnimatePresence,
+  type Variants,
+} from "framer-motion";
 
 interface Service {
   slug: string;
@@ -76,8 +80,12 @@ const containerVariants = {
   },
 };
 
-const riseUpItemVariants = {
-  hidden: { opacity: 0, y: 15 },
+const riseUpItemVariants: Variants = {
+  hidden: {
+    opacity: 0,
+    y: 15,
+  },
+
   visible: {
     opacity: 1,
     y: 0,
@@ -88,10 +96,14 @@ const riseUpItemVariants = {
       mass: 0.8,
     },
   },
+
   exit: {
     opacity: 0,
     y: -10,
-    transition: { duration: 0.2, ease: "easeIn" },
+    transition: {
+      duration: 0.2,
+      ease: "easeIn",
+    },
   },
 };
 
