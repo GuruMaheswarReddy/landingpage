@@ -30,10 +30,10 @@ const videos = [
   {
     id: "video-4",
     number: "04",
-    title: "Placement & Growth",
+    title: "SEO & Ranking Strategies",
     description:
-      "Watch stories that showcase career growth, opportunities, and transformation.",
-    video: "/videodm55.mp4",
+      "Learn how effective SEO practices drive organic traffic and boost visibility.",
+    video: "/websitevideo.mp4",
   },
 ];
 
@@ -42,7 +42,7 @@ export default function VideoShowcase() {
   const [playingIndex, setPlayingIndex] = useState<number | null>(null);
 
   /* =====================================================
-      PLAY / PAUSE VIDEO
+     PLAY / PAUSE VIDEO
   ===================================================== */
 
   const toggleVideo = async (index: number) => {
@@ -71,7 +71,7 @@ export default function VideoShowcase() {
   };
 
   /* =====================================================
-      VIDEO PAUSE EVENT
+     VIDEO PAUSE EVENT
   ===================================================== */
 
   const handlePause = (index: number) => {
