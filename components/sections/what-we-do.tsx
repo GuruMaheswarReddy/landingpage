@@ -18,6 +18,16 @@ interface Service {
 
 const servicesData: Service[] = [
   {
+    slug: "seo",
+    title: "SEO Services",
+    description:
+      "Improve rankings, visibility, and traffic with proven SEO strategies tailored to your business goals, get found faster, and generate real results.",
+    gradientBg:
+      "radial-gradient(circle at 70% 30%, #a855f7 0%, #1e1b4b 60%, #09090b 100%)",
+    image: "/services/seo11.png",
+    url: "https://portfolio.thewebsitemakers.in/seo",
+  },
+  {
     slug: "website-development",
     title: "Website Development",
     description:
@@ -56,16 +66,6 @@ const servicesData: Service[] = [
       "radial-gradient(circle at 50% 50%, #0284c7 0%, #311b92 60%, #09090b 100%)",
     image: "/services/metaads.png",
     url: "https://thewebsitemakers.in/meta-ads/",
-  },
-  {
-    slug: "seo",
-    title: "SEO Services",
-    description:
-      "Improve rankings, visibility, and traffic with proven SEO strategies tailored to your business goals, get found faster, and generate real results.",
-    gradientBg:
-      "radial-gradient(circle at 70% 30%, #a855f7 0%, #1e1b4b 60%, #09090b 100%)",
-    image: "/services/seo11.png",
-    url: "https://thewebsitemakers.in/seo",
   },
 ];
 
