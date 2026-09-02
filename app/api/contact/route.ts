@@ -14,7 +14,7 @@ export async function POST(req: Request) {
     const adminMail = contactNotificationEmail(body);
 
     await sendMail({
-      to: "manoj@thewebsitemakers.in",
+      to: "gurumahesh478@gmail.com",
       subject: adminMail.subject,
       html: adminMail.html,
       text: adminMail.text,
