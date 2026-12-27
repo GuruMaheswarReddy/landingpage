@@ -1,3 +1,7 @@
+# The Website Makers landing page
+
+A Next.js landing page for The Website Makers, presenting its services, clients and contact options.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
